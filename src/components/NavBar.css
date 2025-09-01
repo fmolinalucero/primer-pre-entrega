@@ -1,0 +1,23 @@
+.nav-style{
+    background-color: whitesmoke;
+    padding: 1rem;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+.style1{
+    width: 8rem;
+}
+
+.anchor-style{
+        text-decoration: none;
+        color: orangered;
+        font-style: normal;
+}
+
+.anchor-style:hover{
+    font-style: italic;
+    text-decoration: underline;
+}

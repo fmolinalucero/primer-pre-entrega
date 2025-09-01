@@ -1,0 +1,16 @@
+.style-Cart{
+    color:orangered;
+    font-weight: bold;
+}
+
+.img-cart{
+    width:30px;
+}
+
+.anotherStyle{
+    color:orange;
+    font-weight:normal;
+    font-style:italic;
+    text-align: center;
+    margin-top: 20px;
+}
